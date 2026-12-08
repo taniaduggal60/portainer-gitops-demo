@@ -6,7 +6,7 @@ metadata:
     app: podinfo
     managed-by: portainer-gitops
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: podinfo
@@ -25,7 +25,7 @@ spec:
             - name: PODINFO_UI_COLOR
               value: "#34577c"
             - name: PODINFO_UI_MESSAGE
-              value: "Hello from team-dev, changed in Git only"
+              value: "Deployed via Portainer GitOps"
           readinessProbe:
             httpGet:
               path: /readyz
